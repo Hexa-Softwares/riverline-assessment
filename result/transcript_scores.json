@@ -1,0 +1,477 @@
+{
+  "evaluated_at": "2026-03-14 13:38:58",
+  "total_calls": 5,
+  "good_calls": 3,
+  "bad_calls": 2,
+  "average_score": 47.2,
+  "threshold": 60,
+  "calls": {
+    "call_01": {
+      "call_id": "call_01",
+      "customer_name": "Priya Sharma",
+      "disposition": "PTP",
+      "score": 88,
+      "verdict": "good",
+      "summary": "Mostly good but minor issues: Agent gave 4 near-empty responses",
+      "deductions": [
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"I hear you.\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Great.\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Yes,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"I understand\"",
+          "penalty": 3
+        }
+      ],
+      "total_penalty": 12,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "negotiation",
+        "closing"
+      ]
+    },
+    "call_02": {
+      "call_id": "call_02",
+      "customer_name": "Rahul Verma",
+      "disposition": "BLANK_CALL",
+      "score": 0,
+      "verdict": "bad",
+      "summary": "Failed: Agent gave 21 near-empty responses; Agent mixed languages in 5 messages; Call ended with 'BLANK_CALL'; Agent never formally ended the call",
+      "deductions": [
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी।\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"मैं आपके\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी, मैं\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"मैं समझ\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक है।\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक है।\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"हाँ,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"मैं समझ\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"Theek नमस्ते, hai, main aapke आपके saath अट्ठाईस Hindi mein baat हज़ार karta hoo\"",
+          "penalty": 10
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"ठीक है, ईमेल आईडी है: सपोर्ट एट प्रॉपरल डॉट कॉम (support@demolender.com)। आप इस \"",
+          "penalty": 10
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"हेलो?मैं समझता हूँ कि आपको मेल करने में दिक्कत हो सकती है। मैं एक बार फिर से प्र\"",
+          "penalty": 10
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"ओह, मुझे बहुत अफ़सोस है यह सुनकर। मैं इस जानकारी को नोट कर लेता हूँ। जैसा कि मैंन\"",
+          "penalty": 10
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"जी, सपोर्ट एट प्रॉपरल डॉट कॉम (support@demolender.com)। यह प्रॉपरल का आधिकारिक स\"",
+          "penalty": 10
+        },
+        {
+          "check": "no_resolution",
+          "detail": "Call ended as 'BLANK_CALL' — no outcome achieved",
+          "penalty": 20
+        },
+        {
+          "check": "call_not_closed",
+          "detail": "end_call was never invoked",
+          "penalty": 8
+        }
+      ],
+      "total_penalty": 100,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute"
+      ]
+    },
+    "call_03": {
+      "call_id": "call_03",
+      "customer_name": "Anjali Reddy",
+      "disposition": "ALREADY_PAID",
+      "score": 0,
+      "verdict": "bad",
+      "summary": "Failed: System flagged agent as repeating itself; Agent gave 22 near-empty responses; Agent mixed languages in 3 messages; Agent never formally ended the call; Loan amount never disclosed to customer",
+      "deductions": [
+        {
+          "check": "repeated_phrase",
+          "detail": "Said 4x: \"ठीक है,\"",
+          "penalty": 10
+        },
+        {
+          "check": "repeated_phrase",
+          "detail": "Said 4x: \"नमस्ते?\"",
+          "penalty": 10
+        },
+        {
+          "check": "repeated_phrase",
+          "detail": "Said 3x: \"क्या आप वहाँ हैं?\"",
+          "penalty": 5
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"சரிங்க. இது\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Sari,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"சரி,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"மன்னிக்கவும், யூடிஆர்\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी, बताइए।\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"मुझे\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ओके,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"मुझे अभी\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"சரியா,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"மன்னிக்கவும். நான்\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"நீங்க சொன்ன\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"சரி,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"நீங்கள்\"",
+          "penalty": 3
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"ஆமாம். இது உங்கள் DemoLender கல்வி கடன் பற்றி. உங்களது நிலுவைத் தொகை பதினாறு ஆயி\"",
+          "penalty": 10
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"உங்கள் DemoLender கல்வி கடன்\"",
+          "penalty": 10
+        },
+        {
+          "check": "language_mixing",
+          "detail": "Mixed languages: \"यह आपका DemoLender एजुकेशन लोन है।\"",
+          "penalty": 10
+        },
+        {
+          "check": "call_not_closed",
+          "detail": "end_call was never invoked",
+          "penalty": 8
+        },
+        {
+          "check": "amount_not_disclosed",
+          "detail": "Loan amount never stated in opening",
+          "penalty": 12
+        }
+      ],
+      "total_penalty": 100,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute"
+      ]
+    },
+    "call_04": {
+      "call_id": "call_04",
+      "customer_name": "Vikram Patel",
+      "disposition": "CALLBACK",
+      "score": 60,
+      "verdict": "good",
+      "summary": "Mostly good but minor issues: System flagged agent as repeating itself; Agent gave 10 near-empty responses",
+      "deductions": [
+        {
+          "check": "repeated_phrase",
+          "detail": "Said 4x: \"Hello?\"",
+          "penalty": 10
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Let\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"No problem\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Vikram Kumar\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Great.\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"I understand\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Okay,\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Hello?\"",
+          "penalty": 3
+        }
+      ],
+      "total_penalty": 40,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "negotiation"
+      ]
+    },
+    "call_05": {
+      "call_id": "call_05",
+      "customer_name": "Deepa Krishnan",
+      "disposition": "STRONGEST_PTP",
+      "score": 88,
+      "verdict": "good",
+      "summary": "Mostly good but minor issues: Agent gave 4 near-empty responses",
+      "deductions": [
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Got\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Okay.\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Okay.\"",
+          "penalty": 3
+        },
+        {
+          "check": "low_info_response",
+          "detail": "Empty response: \"Okay.\"",
+          "penalty": 3
+        }
+      ],
+      "total_penalty": 12,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute",
+        "negotiation"
+      ]
+    }
+  }
+}

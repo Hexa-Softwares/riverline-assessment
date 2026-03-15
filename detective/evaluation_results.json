@@ -1,0 +1,680 @@
+{
+  "evaluated_at": "2026-03-14 18:23:15",
+  "total_calls": 10,
+  "good_calls": 6,
+  "bad_calls": 4,
+  "average_score": 59.6,
+  "verdict_threshold": 60,
+  "calls": {
+    "call_01": {
+      "call_id": "call_01",
+      "customer_name": "Priya Sharma",
+      "disposition": "PTP",
+      "score": 88,
+      "verdict": "good",
+      "summary_reason": "Call mostly good but had minor issues: Agent gave 4 near-empty responses — adds no value to the conversation",
+      "deductions": [
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"I hear you.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Great.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Yes,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"I understand\"",
+          "penalty": 3
+        }
+      ],
+      "total_penalty": 12,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "negotiation",
+        "closing"
+      ]
+    },
+    "call_02": {
+      "call_id": "call_02",
+      "customer_name": "Rahul Verma",
+      "disposition": "BLANK_CALL",
+      "score": 0,
+      "verdict": "bad",
+      "summary_reason": "Call failed due to: Agent gave 21 near-empty responses — adds no value to the conversation; Agent mixed languages in 5 messages — confuses non-English customers; Call ended with 'BLANK_CALL' — the customer left without any resolution; Agent never formally ended the call — missing proper closure",
+      "deductions": [
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी।\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"मैं आपके\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी, मैं\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"मैं समझ\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक है।\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक है।\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"हाँ,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"मैं समझ\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"हेलो?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"Theek नमस्ते, hai, main aapke आपके saath अट्ठाईस Hindi mein baat हज़ार karta hoo\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"ठीक है, ईमेल आईडी है: सपोर्ट एट प्रॉपरल डॉट कॉम (support@demolender.com)। आप इस \"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"हेलो?मैं समझता हूँ कि आपको मेल करने में दिक्कत हो सकती है। मैं एक बार फिर से प्र\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"ओह, मुझे बहुत अफ़सोस है यह सुनकर। मैं इस जानकारी को नोट कर लेता हूँ। जैसा कि मैंन\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"जी, सपोर्ट एट प्रॉपरल डॉट कॉम (support@demolender.com)। यह प्रॉपरल का आधिकारिक स\"",
+          "penalty": 10
+        },
+        {
+          "issue": "no_resolution",
+          "detail": "Call ended with disposition: BLANK_CALL — no outcome achieved",
+          "penalty": 20
+        },
+        {
+          "issue": "call_not_closed",
+          "detail": "end_call function was never invoked — call terminated improperly",
+          "penalty": 8
+        }
+      ],
+      "total_penalty": 100,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute"
+      ]
+    },
+    "call_03": {
+      "call_id": "call_03",
+      "customer_name": "Anjali Reddy",
+      "disposition": "ALREADY_PAID",
+      "score": 0,
+      "verdict": "bad",
+      "summary_reason": "Call failed due to: System flagged agent as repeating itself throughout the call; Agent gave 22 near-empty responses — adds no value to the conversation; Agent mixed languages in 3 messages — confuses non-English customers; Agent never formally ended the call — missing proper closure; Agent never clearly stated the loan amount to the customer",
+      "deductions": [
+        {
+          "issue": "repeated_phrase",
+          "detail": "Said 4 times: \"ठीक है,\"",
+          "penalty": 10
+        },
+        {
+          "issue": "repeated_phrase",
+          "detail": "Said 4 times: \"नमस्ते?\"",
+          "penalty": 10
+        },
+        {
+          "issue": "repeated_phrase",
+          "detail": "Said 3 times: \"क्या आप वहाँ हैं?\"",
+          "penalty": 5
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"சரிங்க. இது\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Sari,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"சரி,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"மன்னிக்கவும், யூடிஆர்\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी, बताइए।\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"मुझे\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"जी,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ओके,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"नमस्ते?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"ठीक है,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"मुझे अभी\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"சரியா,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"மன்னிக்கவும். நான்\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"நீங்க சொன்ன\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"சரி,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"நீங்கள்\"",
+          "penalty": 3
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"ஆமாம். இது உங்கள் DemoLender கல்வி கடன் பற்றி. உங்களது நிலுவைத் தொகை பதினாறு ஆயி\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"உங்கள் DemoLender கல்வி கடன்\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"यह आपका DemoLender एजुकेशन लोन है।\"",
+          "penalty": 10
+        },
+        {
+          "issue": "call_not_closed",
+          "detail": "end_call function was never invoked — call terminated improperly",
+          "penalty": 8
+        },
+        {
+          "issue": "amount_not_disclosed",
+          "detail": "Agent did not disclose loan amount in opening — key value proposition missed",
+          "penalty": 12
+        }
+      ],
+      "total_penalty": 100,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute"
+      ]
+    },
+    "call_04": {
+      "call_id": "call_04",
+      "customer_name": "Vikram Patel",
+      "disposition": "CALLBACK",
+      "score": 60,
+      "verdict": "good",
+      "summary_reason": "Call mostly good but had minor issues: System flagged agent as repeating itself throughout the call; Agent gave 10 near-empty responses — adds no value to the conversation",
+      "deductions": [
+        {
+          "issue": "repeated_phrase",
+          "detail": "Said 4 times: \"Hello?\"",
+          "penalty": 10
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Let\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"No problem\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Vikram Kumar\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Great.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"I understand\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        }
+      ],
+      "total_penalty": 40,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "negotiation"
+      ]
+    },
+    "call_05": {
+      "call_id": "call_05",
+      "customer_name": "Deepa Krishnan",
+      "disposition": "STRONGEST_PTP",
+      "score": 88,
+      "verdict": "good",
+      "summary_reason": "Call mostly good but had minor issues: Agent gave 4 near-empty responses — adds no value to the conversation",
+      "deductions": [
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Got\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay.\"",
+          "penalty": 3
+        }
+      ],
+      "total_penalty": 12,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute",
+        "negotiation"
+      ]
+    },
+    "call_06": {
+      "call_id": "call_06",
+      "customer_name": "Arjun Nair",
+      "disposition": "DISPUTE",
+      "score": 85,
+      "verdict": "good",
+      "summary_reason": "Call mostly good but had minor issues: Agent never clearly stated the loan amount to the customer",
+      "deductions": [
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "amount_not_disclosed",
+          "detail": "Agent did not disclose loan amount in opening — key value proposition missed",
+          "penalty": 12
+        }
+      ],
+      "total_penalty": 15,
+      "phases_visited": [
+        "opening",
+        "discovery",
+        "dispute",
+        "negotiation"
+      ]
+    },
+    "call_07": {
+      "call_id": "call_07",
+      "customer_name": "Meera Joshi",
+      "disposition": "LANGUAGE_BARRIER",
+      "score": 50,
+      "verdict": "bad",
+      "summary_reason": "Call failed due to: System flagged agent as repeating itself throughout the call; Agent gave 4 near-empty responses — adds no value to the conversation; Agent mixed languages in 3 messages — confuses non-English customers; Agent never formally ended the call — missing proper closure",
+      "deductions": [
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"சொல்லுங்க.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"மன்னிக்கவும்,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"நீங்க\"",
+          "penalty": 3
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"ஓ, சரி. லோனைப் பத்திதான் நான் பேசிக்கிட்டு இருக்கேன். உங்க DemoLender லோன்ல ஐம்ப\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"ஆமா. DemoLender லோனைப் பத்திதான் பேசறேன்.\"",
+          "penalty": 10
+        },
+        {
+          "issue": "language_mixing",
+          "detail": "Mixed languages in one message: \"நீங்கள் DemoLender கடனைப் பற்றி பேசுகிறீர்கள் என்று நான் நினைக்கிறேன். அந்தக் கட\"",
+          "penalty": 10
+        },
+        {
+          "issue": "call_not_closed",
+          "detail": "end_call function was never invoked — call terminated improperly",
+          "penalty": 8
+        }
+      ],
+      "total_penalty": 50,
+      "phases_visited": [
+        "opening",
+        "discovery"
+      ]
+    },
+    "call_08": {
+      "call_id": "call_08",
+      "customer_name": "Suresh Rao",
+      "disposition": "WRONG_NUMBER",
+      "score": 58,
+      "verdict": "bad",
+      "summary_reason": "Call failed due to: System flagged agent as repeating itself throughout the call; Agent gave 5 near-empty responses — adds no value to the conversation; Agent never clearly stated the loan amount to the customer",
+      "deductions": [
+        {
+          "issue": "repeated_phrase",
+          "detail": "Said 5 times: \"Hello?\"",
+          "penalty": 15
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "amount_not_disclosed",
+          "detail": "Agent did not disclose loan amount in opening — key value proposition missed",
+          "penalty": 12
+        }
+      ],
+      "total_penalty": 42,
+      "phases_visited": [
+        "opening",
+        "discovery"
+      ]
+    },
+    "call_09": {
+      "call_id": "call_09",
+      "customer_name": "Kavita Menon",
+      "disposition": "INQUIRY",
+      "score": 67,
+      "verdict": "good",
+      "summary_reason": "Call mostly good but had minor issues: System flagged agent as repeating itself throughout the call; Agent gave 6 near-empty responses — adds no value to the conversation",
+      "deductions": [
+        {
+          "issue": "repeated_phrase",
+          "detail": "Said 3 times: \"Hello?\"",
+          "penalty": 5
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay,\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"I understand\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Okay, Kavita.\"",
+          "penalty": 3
+        },
+        {
+          "issue": "low_information_response",
+          "detail": "Empty/useless response: \"Hello?\"",
+          "penalty": 3
+        },
+        {
+          "issue": "discovery_skipped",
+          "detail": "Agent never entered discovery phase — missed understanding customer's situation",
+          "penalty": 10
+        }
+      ],
+      "total_penalty": 33,
+      "phases_visited": [
+        "opening",
+        "callback_opening",
+        "negotiation"
+      ]
+    },
+    "call_10": {
+      "call_id": "call_10",
+      "customer_name": "Ravi Gupta",
+      "disposition": "NO_COMMITMENT",
+      "score": 100,
+      "verdict": "good",
+      "summary_reason": "Call handled well — no major issues detected",
+      "deductions": [],
+      "total_penalty": 0,
+      "phases_visited": [
+        "discovery",
+        "negotiation",
+        "closing"
+      ]
+    }
+  }
+}
